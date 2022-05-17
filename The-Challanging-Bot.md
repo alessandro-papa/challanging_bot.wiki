@@ -20,6 +20,8 @@ Welcome to the challanging_bot wiki!
 
 ## Modelling
 
+Does this link work? https://github.com/alessandro-papa/challanging_bot/tree/main/03-matlab-workspace
+
 ## Mechatronic Design
 
 ### Electrical design
