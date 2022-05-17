@@ -1,6 +1,6 @@
 Welcome to the challanging_bot wiki!
 
-What is this project about? 
+## What is this project about? 
 
 - Open Source robotic test-bed for artificial motion learning developed in University of Applied Science in Karlsruhe
 - low-cost, easy-to-use, easy-to-build
