@@ -1,3 +1,0 @@
-- Verbal description
-- scheme
-- ODE's
